@@ -40,13 +40,16 @@ The full RSI-Dojo release is organized around:
 - Utilities for running, validating, and reproducing the environments.
 
 The released environment source list is available in
-[ENVIRONMENTS_SOURCE.md](ENVIRONMENTS_SOURCE.md). It groups the 281 normalized environments
-by domain, records each environment's originating paper, public dataset, or
+[ENVIRONMENTS_SOURCE.md](ENVIRONMENTS_SOURCE.md). It groups the **341** normalized environments
+across **10 domains** (`274` paper / dataset environments and `67` InspectAI environments:
+`273` decontaminated environments retained from the initial collection plus `68` newly added
+environments), records each environment's originating paper, public dataset, or
 InspectAI task source, and summarizes the runtime dependencies used by
 the AutoTrainess runner. Some environments use an LLM judge and require
 `EVAL_OPENAI_AK` and `EVAL_OPENAI_ENDPOINT` to be configured before running.
 
-The packaged environment archive is hosted on
+The environment metadata catalog and packaged archive are hosted on
+[Hugging Face (`szgao/RSI-Dojo`)](https://huggingface.co/datasets/szgao/RSI-Dojo) and mirrored on
 [Figshare](https://figshare.com/s/8f82a1c7669ee44c1a4a).
 
 ## Generating Rollout Trajectories
@@ -68,6 +71,7 @@ git checkout full-code
 ```
 
 2. Download the RSI-Dojo environment archive from
+[Hugging Face](https://huggingface.co/datasets/szgao/RSI-Dojo) or
 [Figshare](https://figshare.com/s/8f82a1c7669ee44c1a4a), unpack it, and add the
 task folders to AutoTrainess.
 
